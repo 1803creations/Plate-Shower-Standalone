@@ -1,0 +1,9 @@
+C:\Users\Matt\source\repos\PlateShower\obj\Debug\PlateShower.csproj.AssemblyReference.cache
+C:\Users\Matt\source\repos\PlateShower\obj\Debug\PlateShower.csproj.CoreCompileInputs.cache
+C:\Users\Matt\source\repos\PlateShower\bin\Debug\PlateShower.dll
+C:\Users\Matt\source\repos\PlateShower\bin\Debug\PlateShower.pdb
+C:\Users\Matt\source\repos\PlateShower\bin\Debug\RagePluginHookSDK.dll
+C:\Users\Matt\source\repos\PlateShower\obj\Debug\PlateShower.csproj.CopyComplete
+C:\Users\Matt\source\repos\PlateShower\obj\Debug\PlateShower.dll
+C:\Users\Matt\source\repos\PlateShower\obj\Debug\PlateShower.pdb
+C:\Users\Matt\source\repos\PlateShower\bin\Debug\ScriptHookVDotNet3.dll
